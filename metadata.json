@@ -1,0 +1,6 @@
+{
+  "name": "Cthulhu Mythos Codex",
+  "description": "An atmospheric Cthulhu Mythos compendium featuring Lovecraftian gods, creatures, characters, and forbidden locations with detailed lore, high-resolution artwork, and an interactive Sanity Meter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

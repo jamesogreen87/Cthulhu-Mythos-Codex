@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Cthulhu Mythos Codex</string>
+
+    <!-- Navigation -->
+    <string name="nav_codex">Codex</string>
+    <string name="nav_archive">Archive</string>
+    <string name="nav_grimoire">Grimoire</string>
+
+    <!-- Top Bar & Sanity -->
+    <string name="sanity_label">SAN</string>
+    <string name="sanity_sheet_title">Mind &amp; Sanity Ward</string>
+    <string name="sanity_score_format">%1$d / 100</string>
+    <string name="sanity_cost_format">-%1$d SAN</string>
+    <string name="sanity_gain_format">+%1$d SAN</string>
+    <string name="sanity_glitch_intensity">Visual Distortion</string>
+    <string name="sanity_rituals_heading">Restoration Rituals</string>
+    <string name="sanity_exposure_log_heading">Recent Psychic Exposures</string>
+    <string name="sanity_no_exposures">Your mind remains untouched by forbidden pages. Open any dossier to begin your study.</string>
+
+    <!-- Codex Home -->
+    <string name="codex_subtitle_lucid">Miskatonic University · Restricted Collection</string>
+    <string name="codex_subtitle_unsettled">Restricted Archive · The shadows seem longer tonight</string>
+    <string name="codex_subtitle_fractured">The margins are whispering · Do not read aloud</string>
+    <string name="codex_subtitle_deranged">Ph\'nglui mglw\'nafh · The stars are nearly right</string>
+    <string name="codex_subtitle_abyssal">IT SEES YOU READING · CLOSE THE TOME</string>
+    <string name="featured_dossier_badge">FEATURED DOSSIER</string>
+    <string name="explore_domains_heading">Mythos Domains</string>
+    <string name="highest_dread_heading">Apex Cosmic Entities</string>
+    <string name="random_encounter_title">Summon Unknown Dossier</string>
+    <string name="random_encounter_subtitle">Draw a random record from the sealed vaults</string>
+
+    <!-- Archive -->
+    <string name="archive_search_placeholder">Search gods, creatures, places, stories…</string>
+    <string name="archive_filter_all">All</string>
+    <string name="archive_empty_title">No Forbidden Records Found</string>
+    <string name="archive_empty_subtitle">Try another name, epithet, or clear your domain filter.</string>
+    <string name="sort_dread">Dread</string>
+    <string name="sort_name">A–Z</string>
+    <string name="sort_domain">Domain</string>
+
+    <!-- Grimoire -->
+    <string name="grimoire_title">Personal Grimoire</string>
+    <string name="grimoire_discovery_progress">Archive Unveiled</string>
+    <string name="grimoire_bookmarks_heading">Bookmarked Dossiers</string>
+    <string name="grimoire_bookmarks_empty_title">No Bookmarked Records</string>
+    <string name="grimoire_bookmarks_empty_subtitle">Mark dossiers with the bookmark sigil to keep them close during your investigations.</string>
+    <string name="grimoire_restore_mind_cta">Open Sanity Ward</string>
+
+    <!-- Detail Screen -->
+    <string name="detail_description_heading">Appearance &amp; Nature</string>
+    <string name="detail_lore_heading">Detailed Lore</string>
+    <string name="detail_classified_heading">Restricted Miskatonic Addendum</string>
+    <string name="detail_classified_locked_cta">Unseal Forbidden Excerpt (-5 SAN)</string>
+    <string name="detail_classified_locked_warning">Viewing sealed testimony further erodes investigator composure.</string>
+    <string name="detail_dossier_facts_heading">Archival Record</string>
+    <string name="detail_related_heading">Connected Mythos Web</string>
+    <string name="detail_inspect_art">Inspect Artwork</string>
+    <string name="detail_first_appearance">First Appearance</string>
+    <string name="detail_author">Chronicler</string>
+    <string name="detail_realm">Domain / Locale</string>
+    <string name="detail_dread_tier">Dread Rating</string>
+    <string name="detail_sanity_toll">Sanity Toll</string>
+
+    <!-- Artwork Viewer -->
+    <string name="artwork_viewer_hint">Pinch or double-tap to zoom</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_bookmark">Toggle bookmark</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_open_sanity_sheet">Open Sanity Meter and Restoration Ward</string>
+    <string name="cd_inspect_artwork">Inspect high-resolution artwork</string>
+    <string name="cd_random_dossier">Open random dossier</string>
+</resources>
